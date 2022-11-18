@@ -1,8 +1,8 @@
-# **Miro Board Affinity Diagramm (alle Daten zusammengesammelt)**
+# **Miro Board - User Research **
 
 
 ***
-## [Miro Board für User Research](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
+## [Miro Board Affinity Diagramm (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
 
 
