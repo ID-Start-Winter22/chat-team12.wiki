@@ -1,4 +1,4 @@
-# **Miro Board Affinity Diagramm (alle Daten zusammengesammelt)*
+# **Miro Board Affinity Diagramm (alle Daten zusammengesammelt)**
 
 
 ***
