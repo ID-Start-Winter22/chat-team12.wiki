@@ -1,4 +1,4 @@
-# **Miro Board - User Research **
+# **Miro Board - User Research**
 
 
 ***
