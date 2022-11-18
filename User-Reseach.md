@@ -15,6 +15,6 @@
 # **Wichtige Informationen und Recherche**
 ***
 ## Was Soll man vermeiden?
-Versuchen allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
+* Versuchen allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
 
 
