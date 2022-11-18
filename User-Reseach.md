@@ -1,4 +1,4 @@
-# **Miro Board User Research**
+# **Miro Board Affinity Diagramm (alle Daten zusammengesammelt)*
 
 
 ***
