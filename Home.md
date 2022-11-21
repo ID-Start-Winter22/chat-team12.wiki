@@ -8,7 +8,7 @@ Our chatbot is designed and developed to help you throughout your day. Whenever 
 #### About Botto:
 
 He is a bear-looking chatbot with a caring attitude leaning more towards a serious side so the user will feel taken serious as well.
-Botto is supposed to be gender-neutral so all users will feel comfortable chatting with him. 
+Botto is supposed to be gender-neutral so all users will feel comfortable chatting with it. 
 
 #### Chatting with Botto:
 
