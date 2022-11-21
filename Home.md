@@ -6,6 +6,8 @@
 Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
 
 ### About Botto:
+<img style="float:right" src = "{https://user-images.githubusercontent.com/114647698/203153324-c2c6286b-daee-41ad-9d78-840302760506.png}">
+
 
 He is a bear-looking chatbot with a caring attitude leaning more towards a serious side so the user will feel taken serious as well.
 Botto is supposed to be gender-neutral so all users will feel comfortable chatting with it. 
