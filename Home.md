@@ -13,7 +13,7 @@ Our chatbot is designed and developed to help you throughout your day. Whenever 
 
 
 
-Botto is a bear-like chatbot with a caring attitude leaning towards a serious side so the user will feel taken serious as well.
+Botto is a bear-like chatbot with a friendly, caring attitude who wants the best for you. It will listen to you without judgement and allways take your problems seriously.
 Our mascot is gender-neutral so all users will feel comfortable chatting with it. 
 
 ### Chatting with Botto:
