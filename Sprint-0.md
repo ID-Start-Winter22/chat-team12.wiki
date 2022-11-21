@@ -1,19 +1,19 @@
 # **User Research**
 
 
-***
+
 ## [Miro Board Affinity Diagramm (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
 
 
 ## [Stakeholder Map und Interviewleitfaden](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764536840255296&cot=14)
 
-***
+
 
 
 
 # **Wichtige Informationen und Recherche**
-***
+
 ## Was Soll man vermeiden?
 * Versuchen allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
 
