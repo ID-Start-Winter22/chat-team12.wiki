@@ -3,7 +3,7 @@
 
 ## About Us!
 
-### Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
+Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
 
 #### About Botto:
 
