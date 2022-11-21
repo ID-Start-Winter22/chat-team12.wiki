@@ -18,3 +18,5 @@ Depending on your answer he will suggest a randomly selected "skill" (exercises 
 #### Our research:
 
 For the skills we sought out a lot of verified health documents which list a roaster of exercises, which we then categorized. Some skills are more efficient for low stress level and some for high stress level situations. We asked potential users in our target group audience on what they think to be is most important. We also asked health professionals about what we should include and avoid.
+
+### Our Team
