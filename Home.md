@@ -2,14 +2,14 @@
 ![Header github 3](https://user-images.githubusercontent.com/114647698/203156700-da3e799e-2cb1-4219-abbd-8d189b2cd97c.jpg)
 
 
-## About Us!
+## About Us
 
 <img align="right" width="35%" src="https://i.postimg.cc/X7cptgGS/image2.png">
 
 
 Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
 
-### About Botto:
+### About Botto
 
 
 
