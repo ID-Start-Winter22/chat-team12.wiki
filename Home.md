@@ -1,5 +1,5 @@
 # Welcome to the chat-team12 wiki!
-![Unbenanntes_Projekt](https://user-images.githubusercontent.com/117979602/203122831-043eb2d9-31fe-419a-8b87-31059059ea97.PNG)
+![](https://user-images.githubusercontent.com/117979602/203122831-043eb2d9-31fe-419a-8b87-31059059ea97.PNG)
 
 ## Here you will find some information about our chatbot and us
 
@@ -12,7 +12,7 @@ Botto is supposed to be gender-neutral so all users will feel comfortable chatti
 
 #### Chatting with Botto:
 
-You can seek out support whenever and wherever you want. Mostly he will ask about how you feel and to rate your stress/anxiety level from 0 to 100%
+You can seek out support whenever and wherever you want. Mostly he will ask about how you feel and to rate your stress/anxiety level from 0 to 100%.
 Depending on your answer he will suggest a randomly selected "skill" (exercises scientifically proven to reduce stress to some).
 
 #### Our research:
