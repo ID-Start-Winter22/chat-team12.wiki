@@ -13,17 +13,17 @@ Our chatbot is designed and developed to help you throughout your day. Whenever 
 
 
 
-He is a bear-looking chatbot with a caring attitude leaning more towards a serious side so the user will feel taken serious as well.
-Botto is supposed to be gender-neutral so all users will feel comfortable chatting with it. 
+Botto is a bear-like chatbot with a caring attitude leaning towards a serious side so the user will feel taken serious as well.
+Our mascot is gender-neutral so all users will feel comfortable chatting with it. 
 
 ### Chatting with Botto:
 
-You can seek out support whenever and wherever you want. Mostly he will ask about how you feel and to rate your stress/anxiety level from 0 to 100%.
-Depending on your answer he will suggest a randomly selected "skill" (exercises scientifically proven to reduce stress to some).
+You can seek out support whenever and wherever you want. Mostly Botto will ask how you are feeling and for you to rate your stress/anxiety level from 0 to 100%.
+Depending on your answer it will suggest skills, awareness or relaxation exercises to help you cope with your stressors .
 
 ### Our Research:
 
-For the skills we sought out a lot of verified health documents which list a roaster of exercises, which we then categorized. Some skills are more efficient for low stress level and some for high stress level situations. We asked potential users in our target group audience on what they think to be is most important. We also asked health professionals about what we should include and avoid.
+We sought out both professional advice and verified health documents which list a number of exercises that we then categorized. Some skills are more efficient for low stress level and some for high stress level situations. Furthermore, we asked potential users in our target audience what they think is most important and how they deal with stress and/or anxiety. In addition, we asked health professionals about important aspects to include and avoid.
 
 ### Our Team:
 
