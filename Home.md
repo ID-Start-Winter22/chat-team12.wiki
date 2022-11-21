@@ -1,4 +1,4 @@
-# Welcome to the chat-team12 wiki!
+# Welcome!
 ![](https://user-images.githubusercontent.com/117979602/203122831-043eb2d9-31fe-419a-8b87-31059059ea97.PNG)
 
 ## About Us!
@@ -19,7 +19,7 @@ Depending on your answer he will suggest a randomly selected "skill" (exercises 
 
 For the skills we sought out a lot of verified health documents which list a roaster of exercises, which we then categorized. Some skills are more efficient for low stress level and some for high stress level situations. We asked potential users in our target group audience on what they think to be is most important. We also asked health professionals about what we should include and avoid.
 
-### Our Team
+### Our Team:
 
 | Name  | Email |
 | ------------- | ------------- |
