@@ -3,10 +3,13 @@
 
 ## About Us!
 
+<img align="right" width="35%" src="https://i.postimg.cc/X7cptgGS/image2.png">
+
+
 Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
 
 ### About Botto:
-<img style="float:right" src = "{https://user-images.githubusercontent.com/114647698/203153324-c2c6286b-daee-41ad-9d78-840302760506.png}">
+
 
 
 He is a bear-looking chatbot with a caring attitude leaning more towards a serious side so the user will feel taken serious as well.
