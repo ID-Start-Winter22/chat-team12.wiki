@@ -1,19 +1,21 @@
-# git status
+# Github Commands erklärt
+
+## git status
 zeigt an ob was geändert wurde 
 
-# git diff
+## git diff
 zeigt an was geändert wurde
 
-# git add
+## git add
 macht die Änderung ,,scharf“ für den Commit (notwendig)
 
-# git commit - m „(Name der Änderung frei wählbar)“
+## git commit - m „(Name der Änderung frei wählbar)“
 commitet es lokal auf dem Rechner
 
-# git log
+## git log
 zeigt alle bis jetzt druchgeführten Commits an
 
-# git push
+## git push
 bringt das Commit schließlich auf GitHub Online, es wird unter der oben gewählten ,,Namen der Änderung“ angezeigt
 
 
