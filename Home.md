@@ -1,7 +1,7 @@
 # Welcome to the chat-team12 wiki!
 ![](https://user-images.githubusercontent.com/117979602/203122831-043eb2d9-31fe-419a-8b87-31059059ea97.PNG)
 
-## Here you will find some information about our chatbot and us
+## About Us!
 
 ### Our chatbot is designed and developed to help you throughout your day. Whenever your stress or anxiety level rises, you can rely on "Botto" 
 
