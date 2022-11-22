@@ -22,7 +22,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
 * Bei Panikattacken hilft es eine enge/wichtige Person anzurufen
 
-### Pains:
+## Pains:
 
 - Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
 - Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
