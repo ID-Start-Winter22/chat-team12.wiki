@@ -51,7 +51,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 + Bei einer gefragten stellte sich fest, dass sie ohne jegliche Hilfe mit Stress klarkam, manchmal braaucht man auch nur Ruhe
 
 
-## User Storys:
+## User Stories:
 
 Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man implementieren kann!
 
