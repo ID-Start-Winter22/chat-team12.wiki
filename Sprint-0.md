@@ -39,6 +39,14 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 7. "Als jemand, der häufig Panikattacken bekommt, brauche ich hilfreiche Tipps um diese so gut wie möglich durchzustehen."
 
+## Pains- und Gains+
+
+### Pains:
+
+- Angst, Stress sind heutzutage oft mit den Bildungsweg eines Menschen verbunden dazu gehören Überforderung und Leistungsdruck in der Schule/Uni
+- Referate / Vorträge und Prüfungen sind häufige Stress- und Angstauslöser
+- Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
+
 ## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
 
