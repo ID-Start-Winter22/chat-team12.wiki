@@ -19,9 +19,10 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * Schüler hatten bei Referate/Vorträge immer das Gefühl von Nervösität/Angst.
 * **Bezugspersonen** -> Freunde, Partner,Familie
 * Atemübungen scheinen sehr hilfreich gegen Stress und Angst zu sein
-* **Ablenkung** 
+* **Ablenkung** -> Musikhören, Yoga, Meditieren
+* Bei Panikattacken hilft es eine enge/wichtige Person anzurufen
 
-## User Storys:
+### User Storys:
 
 1. "Als jemand, der häufig mit Stress- und Angstsituationen zu kämpfen hat und zuvor noch nie Therapie hatte, will ich Vorschläge für professionelle/hilfreiche Tipps, um damit umzugehen."
 2. "Als jemand, der bereits ein wenig Therapie gemacht hat, will ich meine eigenen Skills eintragen und evtl. auch neue kennenlernen."
