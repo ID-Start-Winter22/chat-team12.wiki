@@ -20,10 +20,9 @@ bringt das Commit schließlich auf GitHub Online, es wird unter der oben gewähl
 
 ## git pull
 git pull -> ist eine Kombination aus:
-git fetch -> wird beim pullen durchgeführt, downloaded alle Änderungen des Remote Repository auf den lokalen R
-epo
+* **git fetch** -> wird beim pullen durchgeführt, downloaded alle Änderungen des Remote Repository auf den lokalen Repo
 und:
-git merge -> git führt sofort einen merge durch, dieser wendet die Änderungen des Remotes auf deinen lokalen Repository an.
+* **git merge** -> git führt sofort einen merge durch, dieser wendet die Änderungen des Remotes auf deinen lokalen Repository an.
 Tipp: Man sollte am besten jedes mal bevor man an einer neuen Branch arbeitet / Änderungen vornimmt einen Git Pull durchführen (führt zu weniger / keinen merge - Konflikt(en))
 
 # Git Cheat Sheet
