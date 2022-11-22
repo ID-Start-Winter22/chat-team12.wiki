@@ -19,6 +19,12 @@ zeigt alle bis jetzt druchgeführten Commits an
 bringt das Commit schließlich auf GitHub Online, es wird unter der oben gewählten ,,Namen der Änderung“ angezeigt
 
 ## git pull
+git pull -> ist eine Kombination aus:
+git fetch -> wird beim pullen durchgeführt, downloaded alle Änderungen des Remote Repository auf den lokalen R
+epo
+und:
+git merge -> git führt sofort einen merge durch, dieser wendet die Änderungen des Remotes auf deinen lokalen e Repository an
+Tipp: Man sollte am besten jedes mal bevor man an einer neuen Branch arbeitet / Änderungen vornimmt einen Git Pull durchführen (führt zu weniger / keinen merge - Konflikt(en))
 
 # Git Cheat Sheet
 ![git-cheat-sheet-education_Page_1](https://user-images.githubusercontent.com/114647698/203151345-2a659ebc-7c0d-443b-9c05-d24dc110ca0b.jpg)
