@@ -22,6 +22,15 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
 * Bei Panikattacken hilft es eine enge/wichtige Person zu kontaktieren
 
+### Studierend*innen
+(noch in Bearbeitung)
+
+
+### Therapeut
+(noch in Bearbeitung)
+
+## Fazit aus den Interviews
+
 ### Pains:
 
 - Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
@@ -33,6 +42,14 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 + Es gibt vielfaltige Beruhigungsmethoden für verschiedene Situationen
 + Das Gespräche sollte in Freundschaftlichen Ton und auf Augenhöhe geführt werden
 + Die App ist immer verfügbar 
++ Die App schafft Überblick
+
+### Überraschendes
+
++ Angst und Stress bei jeden vorgekommen und sind miteinander verbunden
++ Achtsamkeit kann überfordernd/nervig sein
++ Bei einer gefragten stellte sich fest, dass sie ohne jegliche Hilfe mit Stress klarkam, manchmal braaucht man auch nur Ruhe
+
 
 ## User Storys:
 
