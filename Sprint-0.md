@@ -20,7 +20,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * **Bezugspersonen** -> Freunde, Partner,Familie
 * Atemübungen scheinen sehr hilfreich gegen Stress und Angst zu sein
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
-* Bei Panikattacken hilft es eine enge/wichtige Person anzurufen
+* Bei Panikattacken hilft es eine enge/wichtige Person zu kontaktieren
 
 ### Pains:
 
