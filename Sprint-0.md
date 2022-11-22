@@ -44,7 +44,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 + Die App ist immer verfügbar 
 + Die App schafft Überblick
 
-### Überraschendes
+### Überraschendes:
 
 + Angst und Stress bei jeden vorgekommen und sind miteinander verbunden
 + Achtsamkeit kann überfordernd/nervig sein
