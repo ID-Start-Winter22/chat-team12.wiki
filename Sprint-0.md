@@ -25,11 +25,16 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 ### User Storys:
 
 1. "Als jemand, der häufig mit Stress- und Angstsituationen zu kämpfen hat und zuvor noch nie Therapie hatte, will ich Vorschläge für professionelle/hilfreiche Tipps, um damit umzugehen."
+
 2. "Als jemand, der bereits ein wenig Therapie gemacht hat, will ich meine eigenen Skills eintragen und evtl. auch neue kennenlernen."
 3. "Als jemand, der nervös ist vor einer Klausur oder Präsentation, will ich eine kurze Atemübung machen."
+
 4. "Als jemand, der seine Emotionen schwer einordnen kann, brauche ich Unterstützung um diese zu identifizieren"
+
 5. "Als jemand der häufig ins Grübeln oder negative Denkspiralen kommt, will ich einen Chatbot, der diese Situationen mit mir durcharbeitet und mich auf Denkfehler hinweist"
+
 6. "Als jemand, der es schwierig findet, Sorgen mit anderen Menschen zu teilen, will ich mit jemandem, der mich nicht verurteilt und mich beratet, reden"
+
 7. "Als jemand, der häufig Panikattacken bekommt, brauche ich hilfreiche Tipps um diese so gut wie möglich durchzustehen."
 
 ## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
