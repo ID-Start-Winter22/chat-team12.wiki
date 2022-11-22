@@ -28,6 +28,12 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 - Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
 - Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
 
+### Gains:
+
++ Es gibt vielfaltige Beruhigungsmethoden für verschiedene Situationen
++ Das Gespräche sollte in Freundschaftlichen Ton und auf Augenhöhe geführt werden
++ Die App ist immer verfügbar 
+
 ## User Storys:
 
 Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man implementieren kann!
