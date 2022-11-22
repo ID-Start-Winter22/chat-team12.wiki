@@ -14,6 +14,13 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 
 ### Schüler*innen
 
+* Schüler stehen ständig unter Druck und in manchen Fällen haben sie keine Person, der sie helfen kann
+* verlieren schnell den Überblick während Prüfungshase
+* Schüler hatten bei Referate/Vorträge immer das Gefühl von Nervösität/Angst.
+* **Bezugspersonen** -> Freunde, Partner,Familie
+*
+*
+
 
 ## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
