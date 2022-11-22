@@ -22,6 +22,12 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
 * Bei Panikattacken hilft es eine enge/wichtige Person anzurufen
 
+### Pains:
+
+- Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
+- Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
+- Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
+
 ## User Storys:
 
 Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man implementieren kann!
@@ -41,11 +47,7 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 ## Pains- und Gains+
 
-### Pains:
 
-- Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
-- Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
-- Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
 
 ## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
