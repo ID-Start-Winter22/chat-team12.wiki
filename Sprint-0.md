@@ -43,8 +43,8 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 ### Pains:
 
-- Angst, Stress sind heutzutage oft mit den Bildungsweg eines Menschen verbunden dazu gehören Überforderung und Leistungsdruck in der Schule/Uni
-- Referate / Vorträge und Prüfungen sind häufige Stress- und Angstauslöser
+- Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
+- Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
 - Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
 
 ## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
