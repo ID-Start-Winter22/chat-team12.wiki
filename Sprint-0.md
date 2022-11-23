@@ -51,7 +51,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 + Bei einer gefragten stellte sich fest, dass sie ohne jegliche Hilfe mit Stress klarkam, manchmal braaucht man auch nur Ruhe
 
 
-## User Stories:
+## User Stories
 <img align="right" width="300" height="400" src="https://i.postimg.cc/ryPXMsmt/Unbenanntes-Projekt.png"> 
 
 
