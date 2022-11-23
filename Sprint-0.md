@@ -14,9 +14,9 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 
 ### Schüler*innen
 
-* Schüler stehen ständig unter Druck und in manchen Fällen haben sie keine Person, der sie helfen kann
-* verlieren schnell den Überblick während Prüfungshase
-* Schüler hatten bei Referate/Vorträge immer das Gefühl von Nervösität/Angst.
+* Schüler stehen ständig unter Druck und in manchen Fällen haben sie keine Person, welche ihnen helfen kann
+* verlieren schnell den Überblick während Prüfungshasen
+* Schüler hatten bei Referaten/Vorträgen immer das Gefühl von Nervösität/Angst.
 * **Bezugspersonen** -> Freunde, Partner,Familie
 * Atemübungen scheinen sehr hilfreich gegen Stress und Angst zu sein
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
