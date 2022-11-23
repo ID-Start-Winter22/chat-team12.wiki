@@ -70,6 +70,8 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 7. "Als jemand, der häufig Panikattacken bekommt, brauche ich hilfreiche Tipps um diese so gut wie möglich durchzustehen."
 
+## Personas
+
 
 
 
