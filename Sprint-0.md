@@ -52,7 +52,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 
 
 ## User Stories:
-<img align="right" width="37%" src="https://i.postimg.cc/ryPXMsmt/Unbenanntes-Projekt.png">
+<img align="right" width="300" height="400" src="https://i.postimg.cc/ryPXMsmt/Unbenanntes-Projekt.png"> 
 
 
 Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man implementieren kann!
@@ -71,6 +71,9 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 7. "Als jemand, der häufig Panikattacken bekommt, brauche ich hilfreiche Tipps um diese so gut wie möglich durchzustehen."
 
 ## Personas
+
+![image](https://user-images.githubusercontent.com/114647698/203580664-9f4e9643-61aa-46d4-90d2-4e61aaee5154.png)
+
 
 
 
