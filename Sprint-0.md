@@ -9,6 +9,10 @@
 * Die App auf **garkeinen** Fall als Ersatz für Psychotherapie werben
 * Der Chatbot soll den Nutzer unterstützen, jedoch darf er nicht zu dränglich sein
 
+### Übungen
+
+(noch in Bearbeitung)
+
 ## Zusammenfassung der Interviews
 Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um den Chatbot, so zu entwickeln, sodass er den Nutzern gut unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Student*innen im Bereich Psychologie, sowie auch einen Therapeut, der sich in dieser Fachrichtung den bestmöglichen Fachkenntnisse beherrscht, durchgeführt.
 
