@@ -2,11 +2,9 @@
 
 ## **Wichtige Informationen und Recherche**
 
-**Synthese**: Hier wird die ganze Recherche zusammengefasst.
-
-### Was Soll man vermeiden?
-* Versuchen allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
-* Die App auf **garkeinen** Fall als Ersatz für Psychotherapie werben
+### Was ist zu vermeiden?
+* Versuche allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
+* Die App ist auf **gar keinen** Fall ein Ersatz für Psychotherapie 
 * Der Chatbot soll den Nutzer unterstützen, jedoch darf er nicht zu dränglich sein
 
 ### Übungen
