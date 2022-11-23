@@ -76,8 +76,7 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 ## Personas
 
-![image](https://user-images.githubusercontent.com/114647698/203580664-9f4e9643-61aa-46d4-90d2-4e61aaee5154.png)
-
+![image](https://user-images.githubusercontent.com/114647698/203606294-f0e7286c-b6b3-4d51-98d6-3eebaed3fc4b.png)
 
 
 
