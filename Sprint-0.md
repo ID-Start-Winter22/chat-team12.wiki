@@ -52,6 +52,8 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 
 
 ## User Stories:
+<img align="right" width="100%" src="https://i.postimg.cc/ryPXMsmt/Unbenanntes-Projekt.png">
+
 
 Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man implementieren kann!
 
