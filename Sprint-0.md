@@ -22,7 +22,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
 * Bei Panikattacken hilft es eine enge/wichtige Person zu kontaktieren
 
-### Studierend*innen
+### Studierende
 (noch in Bearbeitung)
 
 
