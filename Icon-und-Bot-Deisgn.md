@@ -1,7 +1,7 @@
 Hier sind die verschiedenen Chatbot Designs zu finden!
 
 ***
-# Offizieller Chatbot Logo
+# Offizielles Chatbot Logo
 ![BottoIcon](https://user-images.githubusercontent.com/114647698/203575762-1d5669d1-7f82-4b44-a634-8d7ce22ac019.png)
 ![Untitled82_20221121181137](https://user-images.githubusercontent.com/114647698/203575779-469b2361-961c-443b-8513-8aa337d88b43.png)
 
