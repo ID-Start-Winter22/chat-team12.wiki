@@ -11,7 +11,7 @@ Dieses Logo wurde mit dem Hintergrund designed, dass wir uns ursprünglich auf e
 
 ## Idee Maskottchen
 
-INSERT
+Über Brainstorming sind wir zu dem Entschluss gekommen, dass wir Bären am ehesten mit einer freundlichen, empathischen Bezugsperson verbinden. Dies ist zurückzuführen auf Charakteristika wie "kuschelig" und die Assoziation mit Teddybären. Im Therapiebereich wird beispielsweise auch oft mit einem imaginären Tier gearbeitet, das einem in schwierigen Situationen hilft. Da Bärenmotive jedoch recht häufig auf dem Markt zu sehen sind, haben wir uns auf einen Roboter-Bären als unser Maskottchen geeinigt, da dies einen höheren Wiedererkennungswert hat und den Chatbotaspekt auch nochmal mit einbringt.
 
 ![Untitled82_20221121181137](https://user-images.githubusercontent.com/114647698/203575779-469b2361-961c-443b-8513-8aa337d88b43.png)
 
