@@ -13,12 +13,12 @@ Our chatbot is designed and developed to help you throughout your day. Whenever 
 
 
 
-Botto is a bear-like chatbot with a friendly, caring attitude who wants the best for you. It will listen to you without judgement and allways take your problems seriously.
-Our mascot is gender-neutral so all users will feel comfortable chatting with it. 
+Botto is a bear-like chatbot with a friendly, caring attitude who wants the best for you. It will listen to you without judgement and always take your problems seriously.
+Our mascot is gender-neutral so all users can feel comfortable chatting with it. 
 
 ### Chatting with Botto:
 
-You can seek out support whenever and wherever you want. Mostly Botto will ask how you are feeling and for you to rate your stress/anxiety level from 0 to 100%.
+You can seek support whenever and wherever you want. Mostly Botto will ask how you are feeling and for you to rate your stress/anxiety level from 0 to 100%.
 Depending on your answer it will suggest skills, awareness or relaxation exercises to help you cope with your stressors .
 
 ### Our Research:
