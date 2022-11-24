@@ -153,4 +153,8 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 ## Unser Miro Board
 ### [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
+## Sprint Review (PowerPoint)
+[Sprint Review PowerPoint ](https://hmedu-my.sharepoint.com/:p:/g/personal/tarek_shuieb_hm_edu/EburzOhZGhlNuYT5Di35pFUBegdHf09BGm_4b_VfSNOehg?e=kOwIgc)
+
+
 
