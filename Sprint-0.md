@@ -91,6 +91,25 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 
 7. "Als jemand, der häufig Panikattacken bekommt, brauche ich hilfreiche Tipps um diese so gut wie möglich durchzustehen."
 
+### Beispieldialog
+
+> **User:** _"Hilfe!"_
+
+> **Botto:** "Wie hoch schätzt du deinen Stresspegel auf einer Skala von 0-100% ein?"
+
+> **User:** _"50%"_
+
+> **Botto:** "Wollen wir eine Atemübung machen?"
+
+> **User:** _"ja"_
+
+> **Botto:** "Versuch für 4 Sekunden einzuatmen, 7 Sekunden zu halten und 8 Sekunden lang auszuatmen."
+
+> **User:** _"ok"_
+
+> **Botto:** "Wie fühlst du dich jetzt?"
+
+
 ## Personas
 
 ![image](https://user-images.githubusercontent.com/114647698/203606294-f0e7286c-b6b3-4d51-98d6-3eebaed3fc4b.png)
