@@ -49,7 +49,16 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 * Bei Panikattacken hilft es eine enge/wichtige Person zu kontaktieren
 
 ### Studierende
-(noch in Bearbeitung)
+* alles in allem gut Erfahrungen beim studieren gesammelt
+* Prüfungsphasen allerdings auch als stressig empfunden
+* die Studenten hatten am meisten stress bei organisatorischen Sachen wie Emails oder Bewerbungen schreiben
+* leichte soziale Ängste (angst vor ausgrenzung oder vor Leuten spreechen etc.)
+* Umgang mit Stress / Angst: abgaben vor sich her schieben / vermeiden aber auch selbst exposiiton / selber handeln
+* Bezugsperson: gute Freund*innen
+* Übungen: Ablenkung, Tief durchatmen, eher keine Achtsamkeitsübungen wie Meditation etc.
+* Bei Hyperventilation: Auf den Boden gelegt 
+* können sich eher nicht vorstellen das sie so einen Chatbot nutzen würden
+* Chatbot soll Therapie nicht ersetzen, Notfall / Kontaktnummer zum einspeichern wichtig, duzen, entspannend wirken 
 
 
 ### Therapeut
