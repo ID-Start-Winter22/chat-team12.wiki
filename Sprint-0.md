@@ -10,8 +10,12 @@
 * Botto stellt explizit Fragen um Nuzern zu helfen, selber durch das Problem durch zu arbeiten
 *  Dabei bleibt Botto **respektvoll** , **mitfühlend**, **empathisch** gleichtzeitig ist botto auch **Inforamtiv** und zeigt viel Engagement
 
-![image](https://user-images.githubusercontent.com/114647698/203868363-ed2895e7-176d-46ef-a149-f7c7e03d6ec3.png)
+![image](https://user-images.githubusercontent.com/114647698/203869162-37b1f5a6-84ad-45c7-94c1-55561970e5d5.png)
+
+
 Hier ist Bottos 'Tone of Voice' zusehen!
+
+![image](https://user-images.githubusercontent.com/114647698/203868363-ed2895e7-176d-46ef-a149-f7c7e03d6ec3.png)
 
 ## **Wichtige Informationen und Recherche**
 
