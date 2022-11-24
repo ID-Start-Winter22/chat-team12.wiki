@@ -7,19 +7,6 @@
 
 _Wie können wir jungen Menschen in ihrem Alltag helfen, mit Stress und Angst umzugehen?_
 
-## Botto Verhalten und Charakter
-
-### Verhalten und Charakter
-* Botto soll sich freundlich verhalten sowie auch empathisch rüberkommen, sodass der Nutzer sich wohl fühlt
-* Botto stellt explizit Fragen um Nuzern zu helfen, selber durch das Problem durch zu arbeiten
-*  Dabei bleibt Botto **respektvoll** , **mitfühlend**, **empathisch** gleichtzeitig ist botto auch **Inforamtiv** und zeigt viel Engagement
-
-![image](https://user-images.githubusercontent.com/114647698/203869162-37b1f5a6-84ad-45c7-94c1-55561970e5d5.png)
-
-
-Hier ist Bottos 'Tone of Voice' zusehen!
-
-![image](https://user-images.githubusercontent.com/114647698/203868363-ed2895e7-176d-46ef-a149-f7c7e03d6ec3.png)
 
 ## **Wichtige Informationen und Recherche**
 
@@ -149,6 +136,20 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 ### [Stakeholder Map und Interviewleitfaden Miro Link](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764536840255296&cot=14)
 <img width="463" alt="Bildschirmfoto 2022-11-24 um 12 26 06" src="https://user-images.githubusercontent.com/117979602/203773663-364c5d60-b1cc-42bc-9c77-7b1dd6a7960b.png">
 <img width="1166" alt="Bildschirmfoto 2022-11-24 um 12 32 34" src="https://user-images.githubusercontent.com/117979602/203774480-afbdb5d5-b2e6-4ea2-9dca-c8c9be5de485.png">
+
+## Botto Verhalten und Charakter
+
+### Verhalten und Charakter
+* Botto soll sich freundlich verhalten sowie auch empathisch rüberkommen, sodass der Nutzer sich wohl fühlt
+* Botto stellt explizit Fragen um Nuzern zu helfen, selber durch das Problem durch zu arbeiten
+*  Dabei bleibt Botto **respektvoll** , **mitfühlend**, **empathisch** gleichtzeitig ist botto auch **Inforamtiv** und zeigt viel Engagement
+
+![image](https://user-images.githubusercontent.com/114647698/203869162-37b1f5a6-84ad-45c7-94c1-55561970e5d5.png)
+
+
+Hier ist Bottos 'Tone of Voice' zusehen!
+
+![image](https://user-images.githubusercontent.com/114647698/203868363-ed2895e7-176d-46ef-a149-f7c7e03d6ec3.png)
 
 ## Unser Miro Board
 ### [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
