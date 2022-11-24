@@ -12,7 +12,7 @@
 (noch in Bearbeitung)
 
 ## Zusammenfassung der Interviews
-Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entwickeln, sodass er den Nutzern gut unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Student*innen im Bereich Psychologie, sowie auch einen Therapeut, der sich in dieser Fachrichtung den bestmöglichen Fachkenntnisse beherrscht, durchgeführt.
+Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entwickeln, sodass er den User gut unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Studentierende im Bereich der Psychologie, sowie einem Psychotherapeuten durchgeführt.
 
 ### Schüler*innen
 
@@ -36,8 +36,8 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 ### Pains:
 
 - Angst und Stress sind heutzutage oft mit dem Bildungsweg verbunden, insbesondere durch Überforderung und Leistungsdruck in Schule/Studium
-- Referate / Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
-- Die Unterstützung in solchen stressigen Phasen oder Situationen fehlt oft oder wird nicht wahrgenommen
+- Referate/Vorträge und Prüfungen sind ebenfalls häufige Stress- und Angstauslöser
+- Oft fehlt die Unterstützung in solchen stressigen Situationen oder wird nicht wahrgenommen
 
 ### Gains:
 
@@ -48,9 +48,9 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 
 ### Überraschendes:
 
-+ Angst und Stress bei jeden vorgekommen und sind miteinander verbunden
++ Angst und Stress sind miteinander verbunden und kommen bei vielen Menschen vor
 + Achtsamkeit kann überfordernd/nervig sein
-+ Bei einer gefragten stellte sich fest, dass sie ohne jegliche Hilfe mit Stress klarkam, manchmal braaucht man auch nur Ruhe
++ Eine der befragten Personen äußerte, dass sie ohne jegliche Hilfe mit Stress klarkommt, "manchmal braaucht man auch nur Ruhe"
 
 
 ## User Stories
