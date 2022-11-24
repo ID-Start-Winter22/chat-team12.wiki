@@ -137,7 +137,20 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 <img width="463" alt="Bildschirmfoto 2022-11-24 um 12 26 06" src="https://user-images.githubusercontent.com/117979602/203773663-364c5d60-b1cc-42bc-9c77-7b1dd6a7960b.png">
 <img width="1166" alt="Bildschirmfoto 2022-11-24 um 12 32 34" src="https://user-images.githubusercontent.com/117979602/203774480-afbdb5d5-b2e6-4ea2-9dca-c8c9be5de485.png">
 
-## Botto Verhalten und Charakter
+## Name, Verhalten und Charakter von Botto
+
+### Name
+* Dr Sommer
+* Bruno
+* Bosco
+* Bonny
+* Botty
+* Botto
+* Helpa
+* Teo
+* Botchi
+
+Finales Ergebnis: **Botto**
 
 ### Verhalten und Charakter
 * Botto soll sich freundlich verhalten sowie auch empathisch rüberkommen, sodass der Nutzer sich wohl fühlt
