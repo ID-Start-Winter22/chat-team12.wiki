@@ -12,7 +12,7 @@ Inser
 
 ### Was ist zu vermeiden?
 * Versuche allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
-* Die App ist auf **gar keinen** Fall ein Ersatz für Psychotherapie 
+* Der Chatbot ist auf **gar keinen** Fall ein Ersatz für Psychotherapie 
 * Der Chatbot soll den Nutzer unterstützen, jedoch darf er nicht zu aufdringlich sein
 
 ### Übungen
@@ -36,29 +36,29 @@ Inser
 Sammlung an Übungen wird stetig erweitert. Dabei wird darauf geachtet, dass diese wenige bis kaum weitere Hilfsmittel als das Handy selbst benötigen.
 
 ## Zusammenfassung der Interviews
-Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entwickeln, sodass er den User gut unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Studentierende im Bereich der Psychologie, sowie einem Psychotherapeuten durchgeführt.
+Wir haben uns für qualitative Interviews entschieden um möglichst genau herauszufinden, wie der Chatbot den User am besten unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Studierenden im Bereich der Psychologie, sowie einem Psychotherapeuten durchgeführt.
 
 ### Schüler*innen
 
-* Schüler stehen ständig unter Druck und in manchen Fällen haben sie keine Person, welche ihnen helfen kann
+* Schüler*innen stehen ständig unter Druck und häufig haben sie keine Person, welche ihnen helfen kann
 * verlieren schnell den Überblick während Prüfungshasen
-* Schüler hatten bei Referaten/Vorträgen immer das Gefühl von Nervösität/Angst.
-* **Bezugspersonen** -> Freunde, Partner,Familie
+* Gefühle von Nervosität/Angst bei Referaten/Vorträgen 
+* **Bezugspersonen** -> Freunde, Partner, Familie
 * Atemübungen scheinen sehr hilfreich gegen Stress und Angst zu sein
 * **Ablenkung** -> Musikhören, Yoga, Meditieren
 * Bei Panikattacken hilft es eine enge/wichtige Person zu kontaktieren
 
 ### Studierende
-* alles in allem gut Erfahrungen beim studieren gesammelt
+* alles in allem gute Erfahrungen beim studieren gesammelt
 * Prüfungsphasen allerdings auch als stressig empfunden
-* die Studenten hatten am meisten stress bei organisatorischen Sachen wie Emails oder Bewerbungen schreiben
-* leichte soziale Ängste (angst vor ausgrenzung oder vor Leuten spreechen etc.)
-* Umgang mit Stress / Angst: abgaben vor sich her schieben / vermeiden aber auch selbst exposiiton / selber handeln
+* die Studierenden haben am meisten Stress bei organisatorischen Sachen wie Emails oder Bewerbungen schreiben empfunden
+* Stress in sozialen Situationen (angst vor Ausgrenzung oder vor Leuten sprechen etc.)
+* Umgang mit Stress/Angst: Abgaben vor sich herschieben, Vermeidung, aber auch Selbst-Expositon / selber handeln
 * Bezugsperson: gute Freund*innen
-* Übungen: Ablenkung, Tief durchatmen, eher keine Achtsamkeitsübungen wie Meditation etc.
-* Bei Hyperventilation: Auf den Boden gelegt 
-* können sich eher nicht vorstellen das sie so einen Chatbot nutzen würden
-* Chatbot soll Therapie nicht ersetzen, Notfall / Kontaktnummer zum einspeichern wichtig, duzen, entspannend wirken 
+* Übungen: Ablenkung, tief durchatmen, eher keine Achtsamkeitsübungen wie Meditation etc.
+* Bei Hyperventilation: Auf den Boden legen 
+* können sich eher nicht vorstellen, einen solchen Chatbot zu benutzen, äußerten aber, dass es für bestimmte Menschen hilfreich sein kann
+* Chatbot soll Therapie nicht ersetzen, Notfallkontaktnummer zum einspeichern wichtig, duzen, entspannend wirken 
 
 
 ### Therapeut
@@ -77,8 +77,8 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 
 ### Gains:
 
-+ Es gibt vielfaltige Beruhigungsmethoden für verschiedene Situationen
-+ Das Gespräche sollte in Freundschaftlichen Ton und auf Augenhöhe geführt werden
++ Es gibt vielfältige Beruhigungsmethoden für verschiedene Situationen
++ Die Gespräche sollten in einem freundschaftlichen Ton und auf Augenhöhe geführt werden
 + Die App ist immer verfügbar 
 + Die App schafft Überblick
 
@@ -86,7 +86,7 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 
 + Angst und Stress sind miteinander verbunden und kommen bei vielen Menschen vor
 + Achtsamkeit kann überfordernd/nervig sein
-+ Eine der befragten Personen äußerte, dass sie ohne jegliche Hilfe mit Stress klarkommt, "manchmal braaucht man auch nur Ruhe"
++ Eine der befragten Personen äußerte, dass sie ohne jegliche Hilfe mit Stress klarkommt, "manchmal braucht man auch nur Ruhe"
 
 
 ## User Stories
