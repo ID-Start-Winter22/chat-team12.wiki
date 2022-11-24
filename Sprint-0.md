@@ -3,6 +3,10 @@
 
 # **User Research**
 
+## Fragestellung
+
+_Wie können wir jungen Menschen in ihrem Alltag helfen, mit Stress und Angst umzugehen?_
+
 ## Botto Verhalten und Charakter
 
 ### Verhalten und Charakter
