@@ -9,7 +9,23 @@
 
 ### Übungen
 
-(noch in Bearbeitung)
+* Atemübung 4-7-8
+  Atme 4 Sekunden ein. Halte 7 Sekunden die Luft an. Atme 8 Sekunden durch die Nase aus
+* Progressive Muskelentspannung (Funktioniert am besten mit einer anleitenden Audiodatei)
+  Muskelgruppen/Körperteile werden nacheinander für wenige Sekunden angespannt und wieder locker gelassen. Man geht hierbei nach einer
+  bestimmten Reihenfolge (Meistens Hände - Arme - Schultern - Gesicht - Bauch - Brust - Beine - Füße - Gesäß)
+* 5 Dinge Übung
+  Nenne 5 Dinge die du siehst, hörst, fühlst, riechst, spürst
+* Farbenübung
+  Nenne x Dinge, die du siehst. die z.b die Farbe Rot haben
+* Sozialer Kontakt Skill
+  Rufe eine Person an, die du sehr vertraust
+* Brief an meine Feind/in
+  Schreibe einen kurzen Brief an deine Angst/Panik/etc. und vermeide sie als Teil von dir zu sehen, sondern als Gegner
+* Musik Skill
+  Geh in deine Musik Mediathek und skippe 10 Mal
+
+Sammlung an Übungen wird stetig erweitert. Dabei wird darauf geachtet, dass diese wenige bis kaum weitere Hilfsmittel als das Handy selbst benötigen.
 
 ## Zusammenfassung der Interviews
 Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entwickeln, sodass er den User gut unterstützen kann. Die Interviews wurden mit 3 Schüler*innen, 3 Studentierende im Bereich der Psychologie, sowie einem Psychotherapeuten durchgeführt.
@@ -29,7 +45,10 @@ Wir haben uns für qualitative Interviews entschieden, um den Chatbot so zu entw
 
 
 ### Therapeut
-(noch in Bearbeitung)
+
+* Skalierung von 1-10 bzw. 0-100% ist sinnvoll, da sie mittlerweile klinischer Standard ist
+* Soll nicht als Therapieersatz gesehen werden
+* Körperübungen haben sich als effektiv erwiesen (siehe **Übungen**)
 
 ## Fazit aus den Interviews (Synthese)
 
@@ -77,12 +96,12 @@ Hier sind verschiedene Beispiele von Situationen bzw. User Stories, die man impl
 ![image](https://user-images.githubusercontent.com/114647698/203606294-f0e7286c-b6b3-4d51-98d6-3eebaed3fc4b.png)
 
 
+## Stakeholder Map und Interviewleitfaden
+### [Stakeholder Map und Interviewleitfaden Miro Link](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764536840255296&cot=14)
+<img width="463" alt="Bildschirmfoto 2022-11-24 um 12 26 06" src="https://user-images.githubusercontent.com/117979602/203773663-364c5d60-b1cc-42bc-9c77-7b1dd6a7960b.png">
+<img width="1166" alt="Bildschirmfoto 2022-11-24 um 12 32 34" src="https://user-images.githubusercontent.com/117979602/203774480-afbdb5d5-b2e6-4ea2-9dca-c8c9be5de485.png">
 
-
-
-## [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
-
-
-### [Stakeholder Map und Interviewleitfaden](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764536840255296&cot=14)
+## Unser Miro Board
+### [Miro Board (alle Daten zusammengesammelt)](https://miro.com/app/board/uXjVPKMy1zU=/?moveToWidget=3458764537845523246&cot=14)
 
 
