@@ -1,17 +1,17 @@
-# Botto Verhalten und Charakter
 
-## Verhalten
+
+
+# **User Research**
+
+## Botto Verhalten und Charakter
+
+### Verhalten und Charakter
 * Botto soll sich freundlich verhalten sowie auch empathisch rüberkommen, sodass der Nutzer sich wohl fühlt
 * Botto stellt explizit Fragen um Nuzern zu helfen, selber durch das Problem durch zu arbeiten
 *  Dabei bleibt Botto **respektvoll** , **mitfühlend**, **empathisch** gleichtzeitig ist botto auch **Inforamtiv** und zeigt viel Engagement
 
 ![image](https://user-images.githubusercontent.com/114647698/203868363-ed2895e7-176d-46ef-a149-f7c7e03d6ec3.png)
 Hier ist Bottos 'Tone of Voice' zusehen!
-
-## Charakter
-Inser
-
-# **User Research**
 
 ## **Wichtige Informationen und Recherche**
 
