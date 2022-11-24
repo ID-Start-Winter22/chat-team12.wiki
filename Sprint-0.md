@@ -1,3 +1,11 @@
+# Botto Verhalten und Charakter
+
+## Verhalten
+INSERT
+
+## Charakter
+Inser
+
 # **User Research**
 
 ## **Wichtige Informationen und Recherche**
