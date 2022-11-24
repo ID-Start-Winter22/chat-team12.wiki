@@ -5,7 +5,7 @@
 ### Was ist zu vermeiden?
 * Versuche allgemein zu bleiben und die meisten Trigger zu vermeiden (z.B mach dir was zu essen, gehe eine Runde laufen)
 * Die App ist auf **gar keinen** Fall ein Ersatz für Psychotherapie 
-* Der Chatbot soll den Nutzer unterstützen, jedoch darf er nicht zu dränglich sein
+* Der Chatbot soll den Nutzer unterstützen, jedoch darf er nicht zu aufdringlich sein
 
 ### Übungen
 
