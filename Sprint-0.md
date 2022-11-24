@@ -31,7 +31,7 @@ Wir haben für unseren Chatbot uns für qualitativen Interviews entschieden, um 
 ### Therapeut
 (noch in Bearbeitung)
 
-## Fazit aus den Interviews
+## Fazit aus den Interviews (Synthese)
 
 ### Pains:
 
