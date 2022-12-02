@@ -25,3 +25,8 @@
 #### 4.9 visuelle Elemente:
 
 
+# Informatik:
+
+## lauffähiger Chatbot:
+
+
