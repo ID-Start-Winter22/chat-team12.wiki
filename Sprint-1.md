@@ -3,7 +3,12 @@
 ## 1.0 Look and Feel
 
 #### 1.1 Icon:
-![bottoicon](https://user-images.githubusercontent.com/117979602/207048662-5baa03ec-c4d7-42f4-b55b-880a7aab012e.png)
+![bottoicon](https://user-images.githubusercontent.com/117979602/207051997-64f9bfb8-ebf6-4382-8f79-f1d27c358f88.png)
+
+![bottotext](https://user-images.githubusercontent.com/117979602/207052044-aa0412aa-bf2a-41a1-82e4-314a41d048e1.png)
+
+
+
 #### 1.2 Bot Name:
 ##### "Botto"
 - ein Merge aus Bot und Otto
