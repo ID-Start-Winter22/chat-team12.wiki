@@ -6,8 +6,14 @@ Hier sind die verschiedenen Chatbot Designs zu finden!
 ## Idee Logo
 
 Dieses Logo wurde mit dem Hintergrund designed, dass wir uns ursprünglich auf einen Bären als "Maskottchen" geeinigt hatten. Wie unten erwähnt wird, wird der Bär vor allem stilisiert dargestellt oft mit Begriffen, wie "süß", "freundlich", "lieb" in Verbindung gebracht. Kombiniert mit dem typischen Chatbot Roboter, kam unser aktuelles Logo raus. Die gelbe Farbe, wurde gewählt, da gelb mit Freude und Wärme assoziiert wird. Das Lineart ist kein starkes schwarz, da es auf weißem Hintergrund trotzdem noch einen sehr guten Kontrast bildet und zusätzlich vermieden wird, ein sehr hart wirkendes #000000 Schwarz zu verwenden.
- 
+
+### ALT
 ![BottoIcon](https://user-images.githubusercontent.com/114647698/203575762-1d5669d1-7f82-4b44-a634-8d7ce22ac019.png)
+
+### VERBESSERT
+![botto](https://user-images.githubusercontent.com/117979602/207156774-f9502126-7d80-49e5-9386-8f76e9aa9e44.png)
+![bottoicon](https://user-images.githubusercontent.com/117979602/207156883-600c1d1a-83ed-4f09-b8e3-dfa5f585bba8.png)
+
 
 ## Idee Maskottchen
 
