@@ -13,7 +13,10 @@ Dieses Logo wurde mit dem Hintergrund designed, dass wir uns ursprünglich auf e
 ### VERBESSERT
 
 Bottos Ohren haben kleine Veränderungen erfahren. Zusätzlich gibt es noch ein Text Branding bei dem das "O" kleine Botto-ähnliche Ohren hat.
+
+
 ![botto](https://user-images.githubusercontent.com/117979602/207156774-f9502126-7d80-49e5-9386-8f76e9aa9e44.png)
+
 ![bottoicon](https://user-images.githubusercontent.com/117979602/207156883-600c1d1a-83ed-4f09-b8e3-dfa5f585bba8.png)
 
 
