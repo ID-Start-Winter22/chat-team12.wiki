@@ -30,6 +30,7 @@
 - 5 Dinge benennen, die man sieht, (4, die man hört. 3, die man fühlt. 2, die man riecht. 1, das man schmeckt.)
 - 5 Blaue Dinge in der Umgebung suchen und benennen (Mit anderen Farben möglich)
 - Hirn-Flick-Flacks (z.B. Rätsel oder rückwärts von 100 in 7-er Schritten runter zählen)
+- Beruhigende GIFs, Bilder oder Videos anschauen
 
 ## Hohe Anspannung
 ### Abregen (um Emotionen zu regulieren)
