@@ -38,6 +38,8 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 
 #### 4.1 Thema:
 #### 4.2 Begrüßung:
+![image](https://user-images.githubusercontent.com/114647698/207625847-22be05fa-27a7-405f-92a0-5a151f676d7f.png)
+
 #### 4.3 Fehlermeldungen:
 #### 4.4 Fragen:
 #### 4.5 Entschuldigungen:
