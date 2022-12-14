@@ -66,15 +66,19 @@ Hierbei haben wir unsere Stories verfeinert, indem wir die Greet Story von den a
 - https://github.com/ID-Start-Winter22/chat-team12/issues/46#issue-1482116294.
 Hier handelt es um Buttons und die Implementation davon. Buttons wurden implementiert bei der StressLevel Evaluation, um den Nutzer nicht zu überfordern. Dadurch hat den Nutzer nur drei Optionen zur Auswahl -> einfacher fürs Bot nachvollzuziehen. Issue wurde von Ash reviewed
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/29. GIF zur Atemübung implementiert. Wurde von allen reviwed und akzeptiert.
+- https://github.com/ID-Start-Winter22/chat-team12/issues/29. GIF zur Atemübung implementiert. 
+Bearbeitet von: Tarek
+Reviewed von: allen
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/33. Get Name Issue hier gefixt und von Ash, Tarek und Suhal gecheckt. Dabei hat man eine neue Issue aufgedeckt(siehe Issue 49) und wurde auch gefixt
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/34. Implementierung von Giphy API für Ablenkung erflogreich und von allen reviewed und traniert.
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/41. Aufklärung einer Frage -> sollen wir Listen/Dictionaries benutzen, um Stressübungen, Skills usw auszugeben? Da hat sich es festgestellt, dass es für uns eher zu kompliziert ist. Lösung: Mit Utters und Intents arbeiten.
+- https://github.com/ID-Start-Winter22/chat-team12/issues/41. Aufklärung einer Frage -> sollen wir Listen/Dictionaries benutzen, um Stressübungen, Skills usw auszugeben? Da hat sich es herausgestellt, dass es für uns eher zu kompliziert ist. Lösung: Mit Utters und Intents arbeiten.
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/42. Implementierung einer neuen Rule für Suizidgedanken. Nutzer wird eine Suizid-Hotline vorgeschlagen. Reviewed von Suhal.
+- https://github.com/ID-Start-Winter22/chat-team12/issues/42. Implementierung einer neuen Rule für Suizidgedanken. Nutzer wird eine Suizid-Hotline vorgeschlagen. 
+Bearbeitet von: Sissi
+Reviewed von: Suhal
 
 
 
