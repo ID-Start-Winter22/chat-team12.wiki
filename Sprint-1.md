@@ -44,11 +44,16 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 #### 4.6 Informationen:
 #### 4.7 Vorschläge:
 #### 4.8 Zusammenfassung:
-#### 4.9 visuelle Elemente:
+#### 4.9 visuelle Elemente: 
+- Implementierung eines GIFs, die den Nutzer dabei hilft die Atemübung durchzuführen.
+- Prototyp eines Websites erstellt, jedoch schwierigkeiten bei der Implementation (einfachen Navbar geschafft). Issue wird verschoben.
+- Implementationen von GIFs, mit giphy. Nutzer kann nach GIFs fragen, um sich abzulenken.
+- Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
 
 
 # Informatik:
 
 ## lauffähiger Chatbot:
+
 
 
