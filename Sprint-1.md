@@ -7,6 +7,15 @@
 
 ![bottotext](https://user-images.githubusercontent.com/117979602/207052044-aa0412aa-bf2a-41a1-82e4-314a41d048e1.png)
 
+#### Dokumentation zu den Designs
+
+[design doc.pdf](https://github.com/ID-Start-Winter22/chat-team12/files/10241154/design.doc.pdf)
+
+
+[design doc 2.pdf](https://github.com/ID-Start-Winter22/chat-team12/files/10241157/design.doc.2.pdf)
+
+
+
 
 
 #### 1.2 Bot Name:
