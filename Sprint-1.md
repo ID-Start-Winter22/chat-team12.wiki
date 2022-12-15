@@ -97,6 +97,10 @@ Reviewed von: allen
 Bearbeitet von: Sissi
 Reviewed von: Suhal
 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/43 Implementierung von einer Ablenkung Rule und von Ablenkungs - Stories. Nutzer wird abgelenkt (mit Gif oder vorschlägen)
+Bearbeitet von:Theo
+Reviewed von: suhal
+
 
 
 
