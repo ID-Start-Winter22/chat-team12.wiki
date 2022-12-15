@@ -85,9 +85,12 @@ Schlägt verschiedene Übungen vor:
 #### 4.8 Zusammenfassung:
 #### 4.9 visuelle Elemente: 
 - Implementierung eines GIFs, die den Nutzer dabei hilft die Atemübung durchzuführen.
-- Prototyp einer Websites erstellt, jedoch Schwierigkeiten bei der Implementation (einfache Navigation-Bar geschafft). Issue wird auf Sprint 2 verschoben.
 - Implementierung von GIFs, mit giphy. Nutzer kann nach GIFs fragen, um sich abzulenken.
 - Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
+- Prototyp einer Websites erstellt, jedoch Schwierigkeiten bei der Implementation (einfache Navigation-Bar geschafft). Issue wird auf Sprint 2 verschoben.
+
+![frontend](https://user-images.githubusercontent.com/114647698/207971031-956d0d74-c015-405d-9013-310c4ce66d23.png)
+Prototyp unseres Frontends!
 
 
 # Informatik:
