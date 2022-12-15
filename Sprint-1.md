@@ -82,8 +82,7 @@ Schlägt verschiedene Übungen vor:
 "Wollen wir gemeinsam eine Atemübung machen?"
 "Wollen wir gemeinsam eine Übung machen?"
 
-#### 4.8 Zusammenfassung:
-#### 4.9 visuelle Elemente: 
+#### 4.8 visuelle Elemente: 
 - Implementierung eines GIFs, die den Nutzer dabei hilft die Atemübung durchzuführen.
 - Implementierung von GIFs, mit giphy. Nutzer kann nach GIFs fragen, um sich abzulenken.
 - Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
