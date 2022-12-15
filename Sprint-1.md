@@ -10,7 +10,7 @@
 
 
 #### 1.2 Bot Name:
-##### "Botto"
+ **"Botto"**
 - eine Kombination aus Bot/Bär und Otto
 - klingt süß
 - Bären haben die Konnotation eines kuschligen, freundlichen Helfers, so soll auch Botto eine vertrauenswürdige Bezugsperson sein
