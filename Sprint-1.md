@@ -71,11 +71,17 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 Erscheint, wenn Botto den Intent nicht erkennt.
 _"Tut mir leid, das habe ich so nicht verstanden. Kannst du das vielleicht nochmal umformulieren ʕ ˵• ₒ •˵ʔ ?"_
 #### 4.4 Fragen:
-
+Erscheint, vor jeder Übung.
+"Wollen wir gemeinsam eine Atemübung machen?"
+"Wollen wir gemeinsam eine Übung machen?"
 #### 4.5 Entschuldigungen:
 Enthalten in der Fehlermeldung. Anderweitig unpassend!
 #### 4.6 Informationen:
 #### 4.7 Vorschläge:
+Schlägt verschiedene Übungen vor:
+"Wollen wir gemeinsam eine Atemübung machen?"
+"Wollen wir gemeinsam eine Übung machen?"
+
 #### 4.8 Zusammenfassung:
 #### 4.9 visuelle Elemente: 
 - Implementierung eines GIFs, die den Nutzer dabei hilft die Atemübung durchzuführen.
