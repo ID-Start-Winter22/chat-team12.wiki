@@ -28,10 +28,9 @@
 
 #### Farbschema
 
-- #EBE9F4
-- #FFD400
-- #FFE03B
-- #FFFFFF
+
+![ColorPalette](https://user-images.githubusercontent.com/114647698/207976397-22daa842-1c02-48e8-ae2c-635dad13b47b.png)
+
 
 ## 2.0 Geschichte
 
