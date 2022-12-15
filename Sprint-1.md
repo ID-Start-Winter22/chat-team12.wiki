@@ -52,6 +52,16 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 
 ## 4.0 Dialoge
 
+
+<img width="201" alt="Bildschirmfoto 2022-12-15 um 22 10 51" src="https://user-images.githubusercontent.com/116870584/207967982-2c1b11cc-e7d4-424e-988b-93877d47392b.png">
+
+<img width="201" alt="Bildschirmfoto 2022-12-15 um 22 10 58" src="https://user-images.githubusercontent.com/116870584/207967992-944397da-2d14-4809-92fd-d510ee47f8ca.png">
+
+<img width="146" alt="Bildschirmfoto 2022-12-15 um 22 11 11" src="https://user-images.githubusercontent.com/116870584/207968046-0aabd0c2-0d34-4438-9c38-c055ee5996ed.png">
+
+
+<img width="147" alt="Bildschirmfoto 2022-12-15 um 22 11 06" src="https://user-images.githubusercontent.com/116870584/207968028-38a6f99e-4038-46b6-ae4d-ef6335bb2251.png">
+
 #### 4.1 Thema:
 #### 4.2 Begrüßung:
 ![image](https://user-images.githubusercontent.com/114647698/207625847-22be05fa-27a7-405f-92a0-5a151f676d7f.png)
