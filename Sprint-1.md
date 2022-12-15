@@ -26,6 +26,13 @@
 
 - Aktives Zuhören: gefühlsbetonte (affektive) Reaktion auf die Nachrichten des Users, Validierung und Bestätigung von Gefühlen 
 
+#### Farbschema
+
+#EBE9F4
+#FFD400
+#FFE03B
+#FFFFFF
+
 ## 2.0 Geschichte
 
 Botto ist ein genderloser Roboter-Bär, den man grob in die Alterskategorie 30-35 einordnen kann, jedoch ist das keine festlegende Antwort, da Botto ein Roboter ist. 
