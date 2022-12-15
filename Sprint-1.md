@@ -28,10 +28,10 @@
 
 #### Farbschema
 
-#EBE9F4
-#FFD400
-#FFE03B
-#FFFFFF
+- #EBE9F4
+- #FFD400
+- #FFE03B
+- #FFFFFF
 
 ## 2.0 Geschichte
 
@@ -97,10 +97,10 @@ Prototyp unseres Frontends!
 ## lauffähiger Chatbot/Issues:
 
 #### Sprint 1 Issues Zusammenfassung:
-FRONTEND: Tarek, (Suhal)
-DESIGN: Sissi (Maskottchen), Suhal (Icon, Text-Logo)
-IMPLEMENTIERUNG: Alle
-WIKI: Theo (Gliederung), Alle
+- FRONTEND: Tarek, (Suhal)
+- DESIGN: Sissi (Maskottchen), Suhal (Icon, Text-Logo)
+- IMPLEMENTIERUNG: Alle
+- WIKI: Theo (Gliederung), Alle
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/49#issue-1492788640.
 Hierbei haben wir unsere Stories verfeinert, indem wir die Greet Story von den anderen Stories getrennt haben. Dadurch wird das Chatbot weniger verwirrt. Issue wurde hierbei von allen reviewed
