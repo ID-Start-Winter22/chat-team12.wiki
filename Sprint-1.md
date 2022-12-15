@@ -15,8 +15,8 @@
 - klingt süß
 - Bären haben die Konnotation eines kuschligen, freundlichen Helfers, so soll auch Botto eine vertrauenswürdige Bezugsperson sein
 - User schreibt mit einer nahbaren Figur und keinem anonymen und unpersönlichen Roboter
-#### 1.3 Charakter: 
-#### 1.4 Tone-of-Voice:
+#### 1.3 Charakter & Tone of Voice: 
+
 - seriös, aber durch Emoticons trotzdem nahbar
 - verständnisvoll
 - macht keinen Gebrauch von Witzen oder Slang
