@@ -43,9 +43,10 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 
 ## 3.0 Conversation Design Canvas und Worksheet
 
-<img width="1287" alt="Bildschirmfoto 2022-12-15 um 21 27 35" src="https://user-images.githubusercontent.com/116870584/207960287-a9d89857-c8dd-4b8b-aafb-3d2b8c09ecfa
+<img width="1287" alt="Bildschirmfoto 2022-12-15 um 21 27 35" src="https://user-images.githubusercontent.com/116870584/207960287-a9d89857-c8dd-4b8b-aafb-3d2b8c09ecfa.png">
+
 <img width="1334" alt="Bildschirmfoto 2022-12-15 um 21 27 51" src="https://user-images.githubusercontent.com/116870584/207960486-92a86c67-25a0-4f50-ba26-d9495c390960.png">
-.png">
+
 
 
 
