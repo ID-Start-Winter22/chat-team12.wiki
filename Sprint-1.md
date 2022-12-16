@@ -39,6 +39,7 @@
 
 ![ColorPalette](https://user-images.githubusercontent.com/114647698/207976397-22daa842-1c02-48e8-ae2c-635dad13b47b.png)
 
+eventuell noch #87CEFA blau für einen beruhigenden Effekt, auch komplementär zu gelb/orange
 
 ## 2.0 Geschichte
 
