@@ -32,7 +32,6 @@
 - Imitation einer erwachsenen Bezugsperson (z.B. Vetrauenslehrer in der Schule)
 - Wird verbal nie ausschweifend oder zu persönlich (keine ironischen Bemerkungen)
 - vorsichtig
-
 - Aktives Zuhören: gefühlsbetonte (affektive) Reaktion auf die Nachrichten des Users, Validierung und Bestätigung von Gefühlen 
 
 #### Farbschema
