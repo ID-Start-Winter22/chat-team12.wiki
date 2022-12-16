@@ -161,6 +161,27 @@ Reviewed von: Tarek
 Bearbeitet von: Suhal
 Reviewed von: Sissi
 
-- 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/35 Übungen (Therapieunterlagen) nach Stresslevel unterteilen.
+Bearbeitet von: Sissi und Suhal
+Reviewed von Suhal
 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/36 rasa deployment auf einem aws server.
+Bearbeitet von: Sissi 
+Reviewed von: Suhal
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/37  Issues zu Milestone Sprint 1 hinzufügen
+Bearbeitet von: Theo
+Reviewed von: allen während Präsenz
+
+-  https://github.com/ID-Start-Winter22/chat-team12/issues/38 Recherchiert zu Übungen oder hilfsmitteln im internet und unterteilt sie nach stresslevel #38 
+Bearbeitet von: Sissi und Suhal
+Reviewed von: Theo und Tarek
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/40  Wiki für Sprint 1 fertigstellen
+Bearbeitet von: Theo und Suhal
+Reviewed und verbessert von: Tarek
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/41 ](https://github.com/ID-Start-Winter22/chat-team12/issues/45 Fehlermeldungen implementieren
+Bearbeitet von: Tarek und Suhal
+Reviewed von: Tarek
 
