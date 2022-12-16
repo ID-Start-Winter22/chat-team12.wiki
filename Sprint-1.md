@@ -190,7 +190,7 @@ Reviewed und verbessert von: Tarek
 Bearbeitet von: Tarek und Suhal
 Reviewed von: Tarek
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/47 stories kürzen und umschreiben 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/47 Stories umschreiben und modulariesieren, damit Abzweigungen ausgeführt werden können
 Bearbeitet von: Sissi
 Reviewed von: Theo
 
