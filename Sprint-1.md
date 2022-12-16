@@ -185,3 +185,15 @@ Reviewed und verbessert von: Tarek
 Bearbeitet von: Tarek und Suhal
 Reviewed von: Tarek
 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/47 stories kürzen und umschreiben 
+Bearbeitet von: Sissi
+Reviewed von: Theo
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/48  Fehlermeldung Fehler beheben
+Bearbeitet von: Suhal und Sissi
+Reviewed von: Tarek
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/52  Conversation Design Canvas und Worksheet
+Bearbeitet von: Sissi und Theo
+Reviewed von: Tarek
+
