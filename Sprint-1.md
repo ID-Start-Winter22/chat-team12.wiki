@@ -119,6 +119,10 @@ Prototyp unseres Frontends!
 Hierbei haben wir unsere Stories verfeinert, indem wir die Greet Story von den anderen Stories getrennt haben. Dadurch wird das Chatbot weniger verwirrt.
 Issue wurde hierbei von allen reviewed
 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/31.
+Bearbeitet von: Suhal und Sissi
+Reviewed von: Suhal
+
 - https://github.com/ID-Start-Winter22/chat-team12/issues/46#issue-1482116294.
 Hier handelt es um Buttons und die Implementation davon. Buttons wurden implementiert bei der StressLevel Evaluation, um den Nutzer nicht zu überfordern. Dadurch hat den Nutzer nur drei Optionen zur Auswahl -> einfacher fürs Bot nachvollzuziehen. 
 Issue wurde von Ash reviewed
@@ -142,11 +146,21 @@ Bearbeitet von: Sissi
 Reviewed von: Suhal
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/43 Implementierung von einer Ablenkung Rule und von Ablenkungs - Stories. Nutzer wird abgelenkt (mit Gif oder vorschlägen)
-Bearbeitet von:Theo
+Bearbeitet von: Theo
 Reviewed von: suhal
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/30 Frontend der Website - Figma File erstellt und versucht zu übertragen.
 Bearbeitet von: Tarek
 Reviewed von: Suhal und Theo
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/32 Icon wurde überarbeitet und verbessert.
+Bearbeitet von: Suhal
+Reviewed von: Tarek
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/33 hier wurden die Probleme unsere name-action gefixed.
+Bearbeitet von: Suhal
+Reviewed von: Sissi
+
+- 
 
 
