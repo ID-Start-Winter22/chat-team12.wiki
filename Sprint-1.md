@@ -1,5 +1,10 @@
 # Design
 
+## PDF
+
+[präsi botto.pdf](https://github.com/ID-Start-Winter22/chat-team12/files/10244686/prasi.botto.pdf)
+
+
 ## 1.0 Look and Feel
 
 #### 1.1 Icon:
