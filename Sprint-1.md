@@ -139,6 +139,8 @@ Reviewed von: Suhal
 Bearbeitet von:Theo
 Reviewed von: suhal
 
-
+- https://github.com/ID-Start-Winter22/chat-team12/issues/30 Frontend der Website - Figma File erstellt und versucht zu übertragen.
+Bearbeitet von: Tarek
+Reviewed von: Suhal und Theo
 
 
