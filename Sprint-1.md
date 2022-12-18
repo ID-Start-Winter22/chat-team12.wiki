@@ -137,20 +137,20 @@ Bearbeitet von: Suhal und Sissi
 Reviewed von: Suhal
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/46#issue-1482116294.
-Hier handelt es um Buttons und die Implementation davon. Buttons wurden implementiert bei der StressLevel Evaluation, um den Nutzer nicht zu überfordern. Dadurch hat den Nutzer nur drei Optionen zur Auswahl -> einfacher fürs Bot nachvollzuziehen. 
-Issue wurde von Ash reviewed
+Hier handelt es sich um die Implementation von Buttons. Buttons wurden implementiert bei der StressLevel Evaluation sowie an mehreren anderen Stellen, um den Nutzer nicht zu überfordern. Dadurch haben User nur bestimmte Optionen zur Auswahl -> einfacher für den Bot nachvollzuziehen. 
+
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/29. GIF zur Atemübung implementiert. 
 Bearbeitet von: Tarek
 Reviewed von: allen
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/33. Get Name Issue hier gefixt und von Ash, Tarek und Suhal gecheckt. Dabei hat man eine neue Issue aufgedeckt(siehe Issue 49) und wurde auch gefixt
+- https://github.com/ID-Start-Winter22/chat-team12/issues/33. Get Name Issue hier gefixt und von Sissi, Tarek und Suhal gecheckt. Dabei hat man eine neue Issue aufgedeckt(siehe Issue 49) und wurde auch gefixt
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/34. Implementierung von Giphy API für Ablenkung erflogreich. 
 von allen reviewed und traniert.
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/41. Aufklärung einer Frage -> sollen wir Listen/Dictionaries benutzen, um Stressübungen, Skills usw auszugeben? Da hat sich es herausgestellt, dass es für uns eher zu kompliziert ist.
- Lösung: Mit Utters und Intents arbeiten.
+- https://github.com/ID-Start-Winter22/chat-team12/issues/41. Aufklärung einer Frage -> sollen wir Listen/Dictionaries benutzen, um Stressübungen, Skills usw auszugeben? Da hat sich es herausgestellt, dass es für uns eher zu kompliziert ist. Eventuell Weiterführung in Sprint 2
+Lösung: Mit Utters und Intents arbeiten.
 Bearbeitet von: Tarek und Theo
 Reviewed von: Theo
 
@@ -170,7 +170,7 @@ Reviewed von: Suhal und Theo
 Bearbeitet von: Suhal
 Reviewed von: Tarek
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/33 hier wurden die Probleme unsere name-action gefixed.
+- https://github.com/ID-Start-Winter22/chat-team12/issues/33 hier wurden die Probleme unserer name-action gefixed.
 Bearbeitet von: Suhal
 Reviewed von: Sissi
 
@@ -191,14 +191,14 @@ Bearbeitet von: Sissi und Suhal
 Reviewed von: Theo und Tarek
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/40  Wiki für Sprint 1 fertigstellen
-Bearbeitet von: Theo und Suhal
-Reviewed und verbessert von: Tarek
+Bearbeitet von: alle
+Reviewed von: Tarek
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/41 ](https://github.com/ID-Start-Winter22/chat-team12/issues/45 Fehlermeldungen implementieren
 Bearbeitet von: Tarek und Suhal
 Reviewed von: Tarek
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/47 Stories umschreiben und modulariesieren, damit Abzweigungen ausgeführt werden können
+- https://github.com/ID-Start-Winter22/chat-team12/issues/47 alle Stories umschreiben, modulariesieren und durch Checkpoints verbinden, damit Abzweigungen ausgeführt werden können
 Bearbeitet von: Sissi
 Reviewed von: Theo
 
