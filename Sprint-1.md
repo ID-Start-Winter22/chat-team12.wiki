@@ -75,8 +75,12 @@ Botto ist immer für einen da, egal wo, wann, wieso und wie lange.
 
 <img width="147" alt="Bildschirmfoto 2022-12-15 um 22 11 06" src="https://user-images.githubusercontent.com/116870584/207968028-38a6f99e-4038-46b6-ae4d-ef6335bb2251.png">
 
-#### 4.1 Thema:
-#### 4.2 Begrüßung:
+#### 4.1 Themen:
+- dem User helfen, Gefühle zu verstehen und besser einzuordnen
+- Stresslevel erfragen und passende Übungen vorschlagen (Skills, Achtsamkeit, Ablenkung)
+- Helfen, den User abzulenken
+
+#### 4.2 Aufbau Stresslevel-Einschätzung Baumdiagramm:
 ![image](https://user-images.githubusercontent.com/114647698/207625847-22be05fa-27a7-405f-92a0-5a151f676d7f.png)
 
 #### 4.3 Fehlermeldungen:
@@ -87,9 +91,13 @@ _"Tut mir leid, das habe ich so nicht verstanden. Kannst du das vielleicht nochm
 Erscheint, vor jeder Übung.
 "Wollen wir gemeinsam eine Atemübung machen?"
 "Wollen wir gemeinsam eine Übung machen?"
+etc.
 #### 4.5 Entschuldigungen:
 Enthalten in der Fehlermeldung. Anderweitig unpassend!
+
 #### 4.6 Informationen:
+klärt im Rahmen von Übungen über Mentale Gesundheit, Gefühle, Stresstoleranz, und andere Übungen auf
+
 #### 4.7 Vorschläge:
 Schlägt verschiedene Übungen vor:
 "Wollen wir gemeinsam eine Atemübung machen?"
@@ -97,7 +105,7 @@ Schlägt verschiedene Übungen vor:
 
 #### 4.8 visuelle Elemente: 
 - Implementierung eines GIFs, die den Nutzer dabei hilft die Atemübung durchzuführen.
-- Implementierung von GIFs, mit giphy. Nutzer kann nach GIFs fragen, um sich abzulenken.
+- Implementierung von GIFs mit giphy. Nutzer kann nach GIFs fragen, um sich abzulenken.
 - Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
 - Prototyp einer Websites erstellt, jedoch Schwierigkeiten bei der Implementation (einfache Navigation-Bar geschafft). Issue wird auf Sprint 2 verschoben.
 
@@ -121,7 +129,7 @@ Prototyp unseres Frontends!
 
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/49#issue-1492788640.
-Hierbei haben wir unsere Stories verfeinert, indem wir die Greet Story von den anderen Stories getrennt haben. Dadurch wird das Chatbot weniger verwirrt.
+Hierbei haben wir unsere Stories verfeinert, indem wir die Greet Story von den anderen Stories getrennt haben. Dadurch wird der Chatbot weniger verwirrt.
 Issue wurde hierbei von allen reviewed
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/31.
