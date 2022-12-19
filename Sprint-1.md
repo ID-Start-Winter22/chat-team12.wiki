@@ -1,6 +1,6 @@
 # Design
 
-## PDF
+## PDF Design
 
 [präsi botto.pdf](https://github.com/ID-Start-Winter22/chat-team12/files/10244686/prasi.botto.pdf)
 
@@ -109,7 +109,7 @@ Schlägt verschiedene Übungen vor:
 - Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
 - Prototyp einer Websites erstellt, jedoch Schwierigkeiten bei der Implementation (einfache Navigation-Bar geschafft). Issue wird auf Sprint 2 verschoben.
 
-#### 4.8 Reaktionen:
+#### 4.8 Reaktionen auf User Intents (Beleidigung & Herkunftsfrage):
 - auf Beleidigung "Tut mir Leid, falls es dir grade nicht gut geht. Lass uns doch einander trotzdem weiterhin mit Respekt behandeln!"
 - auf Fragen zu Bottos Existenz "Ich bin ein Chatbot, der für dich da ist, wenn du mich mal brauchst :-)"
 
