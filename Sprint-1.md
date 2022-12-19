@@ -109,6 +109,10 @@ Schlägt verschiedene Übungen vor:
 - Bär-Emojis implementiert, wo Botto mehr Charakter zeigen kann.
 - Prototyp einer Websites erstellt, jedoch Schwierigkeiten bei der Implementation (einfache Navigation-Bar geschafft). Issue wird auf Sprint 2 verschoben.
 
+#### 4.8 Reaktionen:
+- auf Beleidigung "Tut mir Leid, falls es dir grade nicht gut geht. Lass uns doch einander trotzdem weiterhin mit Respekt behandeln!"
+- auf Fragen zu Bottos Existenz "Ich bin ein Chatbot, der für dich da ist, wenn du mich mal brauchst :-)"
+
 ![frontend](https://user-images.githubusercontent.com/114647698/207971031-956d0d74-c015-405d-9013-310c4ce66d23.png)
 Prototyp unseres Frontends!
 
