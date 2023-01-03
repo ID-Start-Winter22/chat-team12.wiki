@@ -9,4 +9,4 @@
 
 # Informatik
 
-## Isues:
+## Issues:
