@@ -1,6 +1,6 @@
 # Design
 
-## 1.0 Skript für ein Usability/Concept Testing:
+## 1.0 Skript für Usability/Concept Testing:
 
 ## 2.0 Look & Feel:
 
