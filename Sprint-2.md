@@ -20,6 +20,9 @@ Zitat, "If it's not broken, do not fix it", Zitat Ende
 ## 3.0 digitales Zuhause (Creative Vision):
 
 
+<img width="2004" alt="digitales Zuhause" src="https://user-images.githubusercontent.com/114647698/213669659-b48edbe9-c294-4107-9bdd-88d56150e71e.png">
+
+
 
 # Informatik
 
