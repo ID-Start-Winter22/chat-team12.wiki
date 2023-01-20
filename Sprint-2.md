@@ -22,7 +22,7 @@ Am Look & Feel haben wir nicht viel verändert, da wir bereits sehr zufrieden si
 
 <img width="2004" alt="digitales Zuhause" src="https://user-images.githubusercontent.com/114647698/213669659-b48edbe9-c294-4107-9bdd-88d56150e71e.png">
 
-
+Sein digitales Zuhause soll Komfort und Entspannung ausdrücken, daher haben wir das Design entsprechend gestaltet. 
 
 # Informatik
 
