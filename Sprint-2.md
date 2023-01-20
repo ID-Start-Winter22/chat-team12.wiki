@@ -35,7 +35,7 @@ hier haben wir das Frontend erneuert und verbessert und das digitale Zuhause Des
 Bearbeitet von: Theo und Tarek
 Reviewed von:  allen
 
-- https://github.com/ID-Start-Winter22/chat-team12/issues/31.](https://github.com/ID-Start-Winter22/chat-team12/issues/60
+- https://github.com/ID-Start-Winter22/chat-team12/issues/57
 hier haben wir die Aufgabe im Userresearch bearbeitet
 Bearbeitet von: Theo, Tarek und Sissi
 Reviewed von: Suhal
