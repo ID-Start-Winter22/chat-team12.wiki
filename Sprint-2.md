@@ -12,6 +12,7 @@ Diese sind jedoch meistens darauf zurückzuführen, dass der Befehl „rasa run 
 ## 2.0 Look & Feel:
 
 Am Look & Feel haben wir nicht viel verändert, da wir bereits sehr zufrieden sind. Auch die positiven Meinungen zum Design im Usability-Test haben uns darin bestärkt, die Optik so zu belassen, wie sie ist. 
+Zitat, "If it's not broken, do not fix it", Zitat Ende
 
 ## 3.0 digitales Zuhause (Creative Vision):
 
