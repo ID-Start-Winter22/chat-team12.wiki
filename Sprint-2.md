@@ -30,4 +30,21 @@ Sein digitales Zuhause soll Komfort und Entspannung ausdrücken, daher haben wir
 
 ## Issues:
 
+[- https://github.com/ID-Start-Winter22/chat-team12/issues/49#issue-1492788640.](https://github.com/ID-Start-Winter22/chat-team12/issues/54)
+hier haben wir das Frontend erneuert und verbessert und das digitale Zuhause Designed
+Bearbeitet von: Theo und Tarek
+Reviewed von:  allen
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/31.](https://github.com/ID-Start-Winter22/chat-team12/issues/60
+hier haben wir die Aufgabe im Userresearch bearbeitet
+Bearbeitet von: Theo, Tarek und Sissi
+Reviewed von: Suhal
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/59
+Hier wurde ein natürlicherer Sprachflow implementiert
+Bearbeitet von: Suhal
+Reviewed von: allen
+
+- 
+
 
