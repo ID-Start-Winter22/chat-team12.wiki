@@ -15,6 +15,8 @@
 - Film/Serie anschauen
 - Tanzen
 - Singen
+- Auf einem Bein balancieren
+- scharfen Kaugummi kauen
 
 ## Mittlere Anspannung
 ### Emotionsregulierung
@@ -31,6 +33,9 @@
 - 5 Blaue Dinge in der Umgebung suchen und benennen (Mit anderen Farben möglich)
 - Hirn-Flick-Flacks (z.B. Rätsel oder rückwärts von 100 in 7-er Schritten runter zählen)
 - Beruhigende GIFs, Bilder oder Videos anschauen
+- Emotionen aufschreiben und versuchen zu beschreiben, WIE es sich im Körper anfühlt 
+- Mit dem Haustier spielen
+- Leichtes Gewicht (Weighted Blankets z.B.) auf sich drauflegen
 
 ## Hohe Anspannung
 ### Abregen (um Emotionen zu regulieren)
@@ -43,3 +48,5 @@
 - Eiswürfel im Mund zergehen lassen
 - Situation verlassen, wenn möglich
 - Icepacks auf empfindliche Körperstellen legen
+- Finalgon (Wärmesalbe) auf die Unterarme auftragen
+- Weinen (löst Anspannung)
