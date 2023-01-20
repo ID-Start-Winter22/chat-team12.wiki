@@ -1,5 +1,8 @@
 # Design
 
+## Dokumentation Design Sprint 2
+[Sprint2 Dokumentation.pdf](https://github.com/ID-Start-Winter22/chat-team12/files/10467662/Sprint2.Dokumentation.pdf)
+
 ## 1.0 Skript für Usability/Concept Testing:
 
 <img width="1175" alt="Bildschirmfoto 2023-01-20 um 08 34 55" src="https://user-images.githubusercontent.com/116870584/213642068-75304b31-e4f5-48ad-a223-ff2d66ecec72.png">
@@ -23,6 +26,8 @@ Am Look & Feel haben wir nicht viel verändert, da wir bereits sehr zufrieden si
 <img width="2004" alt="digitales Zuhause" src="https://user-images.githubusercontent.com/114647698/213669659-b48edbe9-c294-4107-9bdd-88d56150e71e.png">
 
 Sein digitales Zuhause soll Komfort und Entspannung ausdrücken, daher haben wir das Design entsprechend gestaltet. 
+
+
 
 # Informatik
 
