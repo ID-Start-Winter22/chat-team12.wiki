@@ -33,7 +33,7 @@ Sein digitales Zuhause soll Komfort und Entspannung ausdrücken, daher haben wir
 [- https://github.com/ID-Start-Winter22/chat-team12/issues/49#issue-1492788640.](https://github.com/ID-Start-Winter22/chat-team12/issues/54)
 hier haben wir das Frontend erneuert und verbessert und das digitale Zuhause Designed
 Bearbeitet von: Theo und Tarek
-Reviewed von:  allen
+Reviewed von: Allen
 
 - https://github.com/ID-Start-Winter22/chat-team12/issues/57
 hier haben wir die Aufgabe im Userresearch bearbeitet
@@ -45,6 +45,25 @@ Hier wurde ein natürlicherer Sprachflow implementiert
 Bearbeitet von: Suhal
 Reviewed von: allen
 
-- 
+- https://github.com/ID-Start-Winter22/chat-team12/issues/58
+hier wurde implementiert das der User seine eigenen Skills einfügen kann
+Bearbeitet von: Sissi und Suhal
+Reviewed von: Allen
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/56
+hier ging es um das fertigstellen des Wikis zu Sprint 2
+Bearbeitet von: Theo und Tarek
+Reviewed von: Ash
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/44
+hier wurde die indecisive Story überarbeitet
+Bearbeitet von: Suhal
+Reviewed von: Ash
+
+- https://github.com/ID-Start-Winter22/chat-team12/issues/39
+wurde auf das Issue ChitChat übertragen
+Bearbeitet von: Allen
+Reviewed von: Allen
+
 
 
