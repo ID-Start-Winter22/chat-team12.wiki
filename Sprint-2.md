@@ -14,7 +14,7 @@ Diese sind jedoch meistens darauf zurückzuführen, dass der Befehl „rasa run 
 ![Neues Frontent](https://user-images.githubusercontent.com/116870584/213669280-a67ee2be-2580-4b76-852d-9322fdf63f00.png)
 
 
-Am Look & Feel haben wir nicht viel verändert, da wir bereits sehr zufrieden sind. Auch die positiven Meinungen zum Design im Usability-Test haben uns darin bestärkt, die Optik so zu belassen, wie sie ist. Allerdings haben wir die Landingpage erneuert und verbessert.
+Am Look & Feel haben wir nicht viel verändert, da wir bereits sehr zufrieden sind. Auch die positiven Meinungen zum Design im Usability-Test haben uns darin bestärkt, die Optik so zu belassen, wie sie ist. Allerdings haben wir die Frontend erneuert und verbessert.
 
 
 ## 3.0 digitales Zuhause (Creative Vision):
